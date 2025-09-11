@@ -7,17 +7,25 @@
 <!-- * * * * * * * to get started with your project! * * * * * * * -->
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
-<div class="h-screen w-screen justify-center bg-black text-white">
-  <nav class="h-20 w-full m-0 bg-[#1b1b1b]">
-    <h1 class="text-3xl font-bold p-5">TaskFlow</h1>
+<div class="h-full w-screen justify-center bg-black text-white">
+  <nav class="h-20 w-full m-0 bg-[#000000]">
+    <h1 class="text-3xl font-bold p-5 pl-20">TaskFlow</h1>
   </nav>
-  <div class="flex flex-col h-1/4 justify-center items-center mt-10">
-    <h1 class="text-[20vw]">TaskFlow</h1>
+  <div class="flex flex-col h-1/4 justify-center items-center mt-1">
+    <h1 class="text-[20vw] opacity-10">TaskFlow</h1>
   </div>
-  <div class="flex flec-col justify-center items-center gap-10 mt-10">
-    <button class="h-20 w-40 bg-[#2c2c2c] border-double border-amber-50 rounded-2xl">Explore</button>
-    <button class="h-20 w-40 bg-[#2c2c2c]  rounded-2xl">Explore</button>
+  <div class="flex flec-col justify-center items-center gap-10">
+    <button class="h-20 w-40 bg-[#111111] border-double text-2xl border-amber-50 rounded-2xl">
+      Explore
+    </button>
+    <button
+      routerLink="/dashboard"
+      class="h-20 w-auto p-3 bg-[#111111] rounded-2xl text-2xl font-mono"
+    >
+      Get Started
+    </button>
   </div>
+  <app-features></app-features>
 </div>
 
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
@@ -28,4 +36,4 @@
 <!-- * * * * * * * * * * End of Placeholder  * * * * * * * * * * * * -->
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
-<router-outlet />
+
